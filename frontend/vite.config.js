@@ -10,7 +10,6 @@ export default defineConfig({
           groups: [{
             name: 'three-vendor',
             test: /node_modules[\\/](three|@react-three|react-reconciler)[\\/]/,
-            maxSize: 450 * 1024
           }]
         }
       }
