@@ -1,0 +1,11 @@
+# Local Supabase Auth configuration. For a hosted project, enable anonymous
+# sign-ins under Authentication > Sign In / Providers > Anonymous Sign-Ins.
+[auth]
+enable_signup = true
+enable_anonymous_sign_ins = true
+
+[auth.email]
+enabled = false
+
+[auth.rate_limit]
+anonymous_users = 30

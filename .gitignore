@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+**/.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+.venv/
+.env.local
+**/.env.local
+**/.env.development.local
